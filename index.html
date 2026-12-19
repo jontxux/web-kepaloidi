@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <script>
+        /* Encaminado por idioma.
+           Va en el <head> y antes de pintar nada, para que no haya parpadeo.
+           Solo redirige DESDE la raíz: /eu/ y /es/ no redirigen nunca, para que
+           Googlebot (que rastrea en inglés) pueda indexar ambas versiones. */
+        (function () {
+            try {
+                // Idioma por defecto para quien no pide ni euskera ni castellano.
+                // Debe coincidir con X_DEFAULT de build.js y con el hreflang
+                // x-default: si cambias uno, cambia el otro.
+                var POR_DEFECTO = 'eu';
+
+                var guardado = localStorage.getItem('language');
+                var nav = (navigator.language || navigator.userLanguage || '').toLowerCase();
+                var lang = guardado;
+                if (lang !== 'es' && lang !== 'eu') {
+                    if (nav.indexOf('eu') === 0)      lang = 'eu';
+                    else if (nav.indexOf('es') === 0) lang = 'es';
+                    else                              lang = POR_DEFECTO;
+                }
+                // Abierto como fichero local no hay servidor que resuelva el directorio.
+                var destino = lang + '/' + (location.protocol === 'file:' ? 'index.html' : '');
+                location.replace(destino + location.hash);
+            } catch (e) { /* sin JS o sin localStorage: quedan los enlaces de abajo */ }
+        })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnicería Kepa Loidi · Kepa Loidi Harategia — Orio</title>
+
+    <!-- Esta página solo encamina hacia /eu/ o /es/: no debe competir con ellas. -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/">
+    <link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/">
+    <link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <meta name="theme-color" content="#8B1A1A">
+
+
+    <style>
+        :root { --rojo: #8B1A1A; --crema: #F9F6F3; --gris: #6B6B6B; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            background: var(--crema);
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            padding: 40px 20px; text-align: center;
+        }
+        img { width: 260px; max-width: 72%; height: auto; margin-bottom: 40px; filter: brightness(0); }
+        p { color: var(--gris); margin-bottom: 28px; font-size: 1.05rem; }
+        .idiomas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        a {
+            display: inline-block; min-width: 190px;
+            padding: 18px 34px; border-radius: 40px;
+            background: var(--rojo); color: #fff;
+            text-decoration: none; font-weight: 700; font-size: 1.05rem;
+            transition: background .25s ease, transform .25s ease;
+        }
+        a:hover { background: #6B1212; transform: translateY(-2px); }
+        a .sub { display: block; font-weight: 400; font-size: .85rem; opacity: .85; margin-top: 2px; }
+    </style>
+</head>
+<body>
+    <main>
+        <img src="img/kepaloidi-logo.png" alt="Carnicería Kepa Loidi" width="401" height="158">
+        <p lang="eu">Aukeratu hizkuntza</p>
+        <div class="idiomas">
+            <a href="eu/" hreflang="eu" lang="eu">Euskaraz<span class="sub">Kepa Loidi Harategia</span></a>
+            <a href="es/" hreflang="es" lang="es">Castellano<span class="sub">Carnicería Kepa Loidi</span></a>
+        </div>
+    </main>
+</body>
+</html>

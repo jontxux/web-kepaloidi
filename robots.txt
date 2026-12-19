@@ -1,0 +1,8 @@
+# Carnicería Kepa Loidi - https://www.kepaloidi.com/
+User-agent: *
+Allow: /
+
+# Plantilla de la que se generan /es/ y /eu/: no es una página del sitio.
+Disallow: /src/
+
+Sitemap: https://www.kepaloidi.com/sitemap.xml

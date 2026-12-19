@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.kepaloidi.com/eu/</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/"/>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/"/>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/eu/lege-oharra.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/lege-oharra.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/lege-oharra.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/aviso-legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/lege-oharra.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/lege-oharra.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/eu/pribatutasuna.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/pribatutasuna.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/pribatutasuna.html"/>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/pribatutasuna.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/pribatutasuna.html"/>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/eu/txistorra.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/txistorra.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/txistorra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/txistorra.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/txistorra.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/txistorra.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/txistorra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/txistorra.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/eu/odolkia.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/odolkia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/morcilla.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/odolkia.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/morcilla.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/odolkia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/morcilla.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/odolkia.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/eu/prestatuak.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/prestatuak.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/precocinados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/prestatuak.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kepaloidi.com/es/precocinados.html</loc>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://www.kepaloidi.com/eu/prestatuak.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kepaloidi.com/es/precocinados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kepaloidi.com/eu/prestatuak.html"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

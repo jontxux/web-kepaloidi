@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada · Carnicería Kepa Loidi</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+    <meta name="theme-color" content="#8B1A1A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8B1A1A;
+            --color-dark: #1A1A1A;
+            --color-gray: #6B6B6B;
+            --color-cream: #F9F6F3;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Lato', sans-serif;
+            background: var(--color-cream);
+            color: var(--color-dark);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .box { max-width: 560px; }
+        /* El PNG del logo es azul; el sitio lo recolorea por filtro igual que en el header */
+        .logo { width: 240px; max-width: 70%; height: auto; margin-bottom: 32px; filter: brightness(0); }
+        .code {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(4rem, 18vw, 7rem);
+            line-height: 1;
+            color: var(--color-primary);
+            margin-bottom: 8px;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.4rem, 5vw, 2rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        p { color: var(--color-gray); line-height: 1.7; margin-bottom: 32px; }
+        .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .button {
+            display: inline-block;
+            padding: 14px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        .button-primary { background: var(--color-primary); color: #fff; }
+        .button-primary:hover { background: #6B1212; transform: translateY(-2px); }
+        .button-ghost { border: 2px solid var(--color-primary); color: var(--color-primary); }
+        .button-ghost:hover { background: var(--color-primary); color: #fff; }
+    </style>
+</head>
+<body>
+    <main class="box">
+        <img src="/img/kepaloidi-logo.png" alt="Carnicería Kepa Loidi" class="logo" width="401" height="158">
+        <div class="code">404</div>
+        <h1>Esta página no existe<br><span lang="eu">Orri hau ez da existitzen</span></h1>
+        <p>
+            Puede que el enlace esté roto o que la página haya cambiado de sitio.
+            Vuelve al inicio o escríbenos y te echamos una mano.
+        </p>
+        <div class="actions">
+            <a href="/" class="button button-primary">Volver al inicio</a>
+            <a href="https://wa.me/34943832565" class="button button-ghost" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+        </div>
+    </main>
+</body>
+</html>
